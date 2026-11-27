@@ -13,14 +13,39 @@ const METHODS = {
       'Confusing interview type (structured / semi-structured / unstructured) with paradigm.',
       'Failing to brief participants on recording and confidentiality.',
     ],
-    sample: 'Qualitative — aim for theoretical saturation; typically 8–20 interviews depending on heterogeneity of participants and depth of construct. Pilot at least one.',
-    template: `Interview guide skeleton:
+    sample: 'Qualitative — aim for theoretical saturation; it depends on heterogeneity of participants and depth of construct. Pilot at least one.',
+    template: `ORDER OF THE QUESTIONS — For qualitative data (for interviews)
 
-1. Opening — purpose, consent confirmation, recording, anonymity.
-2. Warm-up — background, role, context (2–3 questions).
-3. Core — main constructs, 4–6 open questions with planned probes.
-4. Sensitive items — placed mid-interview, signposted.
-5. Closing — anything you'd add, snowball ask, debrief contact.`,
+1. Warm-up / Orienting Questions (Build Rapport & Set Context)
+   - “Can you tell me a little about yourself and your experience with [research topic]?”
+   - “How did you first become involved with [topic]?”
+
+2. Grand Tour Questions (Broad Exploration)
+   - “Can you walk me through a typical day where you engage with [topic]?”
+   - “Can you describe a situation where [key issue] played a major role?”
+
+3. Core Questions (Deep Exploration)
+   - “How do you perceive [key issue] in your work/life?”
+   - “What challenges do you face when dealing with [topic]?”
+   - Probing Follow-ups: “Can you elaborate on that?” “What do you mean by that?” “Can you give me a specific example?”
+
+4. Contrast Questions (Encouraging Comparisons)
+   - “How does this experience compare to your past experiences?”
+   - “Has your perspective on this changed over time? If so, how?”
+
+5. Reorienting Questions (Refocusing or Redirecting)
+   - “Earlier, you mentioned [X]. How does that relate to [Y]?”
+   - “If you had to explain this to someone unfamiliar with the topic, how would you describe it?”
+
+6. Doorknob Question (Final Unexpected Insight)
+   - “Before we finish, is there anything important I haven’t asked that you think I should know?”
+   - “If you could change one thing about [topic], what would it be and why?”
+
+7. Debriefing Questions (Closing & Reflection)
+   - “How did you feel about this interview?”
+   - “Do you have any final thoughts or questions for me?”
+
+<em>You don't have to ask all of these questions, ask the ones that are most relevant and required during the interview.</em>`,
   },
   survey: {
     title: 'Survey', icon: 'clipboard-list',
@@ -251,12 +276,43 @@ function renderPanel(methodId) {
           <label class="mt-3">Your sample-size plan</label>
           <textarea id="sample-size" rows="3">${escapeHtml(s.sampleSize || '')}</textarea>
         </div>
-      </div>
+      </div>template: `ORDER OF THE QUESTIONS — For qualitative data (for interviews)
+
+1. Warm-up / Orienting Questions (Build Rapport & Set Context)
+   - “Can you tell me a little about yourself and your experience with [research topic]?”
+   - “How did you first become involved with [topic]?”
+
+2. Grand Tour Questions (Broad Exploration)
+   - “Can you walk me through a typical day where you engage with [topic]?”
+   - “Can you describe a situation where [key issue] played a major role?”
+
+3. Core Questions (Deep Exploration)
+   - “How do you perceive [key issue] in your work/life?”
+   - “What challenges do you face when dealing with [topic]?”
+   - Probing Follow-ups: “Can you elaborate on that?” “What do you mean by that?” “Can you give me a specific example?”
+
+4. Contrast Questions (Encouraging Comparisons)
+   - “How does this experience compare to your past experiences?”
+   - “Has your perspective on this changed over time? If so, how?”
+
+5. Reorienting Questions (Refocusing or Redirecting)
+   - “Earlier, you mentioned [X]. How does that relate to [Y]?”
+   - “If you had to explain this to someone unfamiliar with the topic, how would you describe it?”
+
+6. Doorknob Question (Final Unexpected Insight)
+   - “Before we finish, is there anything important I haven’t asked that you think I should know?”
+   - “If you could change one thing about [topic], what would it be and why?”
+
+7. Debriefing Questions (Closing & Reflection)
+   - “How did you feel about this interview?”
+   - “Do you have any final thoughts or questions for me?”
+
+<em>You don't have to ask all of these questions, ask the ones that are most relevant and required during the interview.</em>`,
 
       <div class="mt-5">
         <p class="text-xs uppercase tracking-wider text-ink-soft mb-1">Template</p>
-        <pre class="font-mono text-xs whitespace-pre-wrap bg-parchment-warm p-3 rounded border border-rule">${escapeHtml(m.template)}</pre>
-      </div>
+        <pre class="font-mono text-xs whitespace-pre-wrap bg-parchment-warm p-3 rounded border border-rule">${m.template}</pre>
+      </div
 
       <div class="mt-5">
         <label>Method-specific notes</label>
