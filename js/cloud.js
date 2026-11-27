@@ -95,10 +95,16 @@ async function pullFromCloud() {
 async function pushToCloud(state) {
   if (!currentUser) return;
   try {
+    const done = [];
+    for (let i = 0; i <= 9; i++) {
+      if (state.progress?.[i]?.status === 'complete') done.push(`Step ${i}`);
+    }
+
     const payload = {
       user_id: currentUser.id,
       email: currentUser.email,
       student_name: currentUser.user_metadata?.student_name || '',
+      completed_steps: done.length ? done.join(', ') : 'None yet',
       state_json: state,
       updated_at: new Date().toISOString(),
     };
