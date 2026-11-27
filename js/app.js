@@ -3,6 +3,7 @@ import { get, setPath, exportJSON, subscribe } from './state.js';
 import { route, startRouter } from './router.js';
 import { renderMap } from './map.js';
 import { render as renderPortfolio } from './portfolio.js';
+import { renderLecturer } from './lecturer.js';
 import { mountToolkit } from './toolkit.js';
 import { refreshIcons, toast } from './ui.js';
 import { initCloud } from './cloud.js';
@@ -24,6 +25,7 @@ function view() { return document.getElementById('view'); }
 
 route('#/map', () => { renderMap(view()); refreshIcons(); });
 route('#/portfolio', () => { renderPortfolio(view()); refreshIcons(); });
+route('#/lecturer', () => { renderLecturer(view()); refreshIcons(); });
 route('#/workshop/:n', (p) => {
   const n = parseInt(p.n, 10);
   if (Number.isInteger(n) && n >= 0 && n <= 9) {
