@@ -29,7 +29,7 @@ const PANELS = [
       'Quasi-experimental ANOVA across three retail conditions, n=240, stratified by store size.',
       'Twelve semi-structured interviews, snowball sampling, reflexive thematic analysis (Braun and Clarke).',
     ] },
-  { key: 'plan', title: 'Plan',
+ { key: 'plan', title: 'Plan (optional, useful for the dissertation stage)',
     fields: ['Milestones: when does each move happen?', 'Risks and mitigations.'],
     examples: [
       'Weeks 1–4 instrument design; 5–8 data collection; 9–12 analysis; 13–14 write-up; viva week 16.',
@@ -44,7 +44,7 @@ export function render(container) {
     <section class="space-y-3" id="design-panels"></section>
 
     <div class="card-tinted card">
-      <p class="text-sm text-ink-soft mb-2">When all five panels are drafted, generate a printable one-page summary.</p>
+      <p class="text-sm text-ink-soft mb-2">Once the first four panels are drafted (Plan is optional), generate a printable one-page summary.</p>
       <button id="gen-summary" class="btn btn-primary">Generate design summary</button>
     </div>
   `);
