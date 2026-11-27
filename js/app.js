@@ -5,6 +5,7 @@ import { renderMap } from './map.js';
 import { render as renderPortfolio } from './portfolio.js';
 import { mountToolkit } from './toolkit.js';
 import { refreshIcons, toast } from './ui.js';
+import { initCloud } from './cloud.js';
 
 import { render as s0 } from './workshops/step0.js';
 import { render as s1 } from './workshops/step1.js';
@@ -88,3 +89,4 @@ subscribe((state) => {
 // Boot router
 startRouter();
 refreshIcons();
+initCloud();
