@@ -50,10 +50,9 @@ function toolCard(id, icon, title, body, openByDefault = false) {
 function readingHtml() {
   return `
     <div class="space-y-2">
-      <a href="#" data-tk="reading-saunders" class="btn w-full justify-center" aria-disabled="true">Saunders textbook</a>
-      <a href="#" data-tk="reading-bell" class="btn w-full justify-center" aria-disabled="true">Bell textbook</a>
+      <a href="assets/saunders.pdf" target="_blank" rel="noopener" data-tk="reading-saunders" class="btn w-full justify-center">Saunders textbook</a>
+      <a href="assets/bell.pdf" target="_blank" rel="noopener" data-tk="reading-bell" class="btn w-full justify-center">Bell textbook</a>
     </div>
-    <p class="text-xs text-ink-soft mt-2">Add links to your readings here.</p>
   `;
 }
 
@@ -191,11 +190,6 @@ function wire(host) {
         setPath('toolkit.sessionNotes', arr);
       }, 250);
     });
-  });
-
-  // Reading materials placeholders — prevent navigation
-  host.querySelectorAll('[data-tk="reading-saunders"], [data-tk="reading-bell"]').forEach((a) => {
-    a.addEventListener('click', (e) => { e.preventDefault(); });
   });
 
   // Mistakes
