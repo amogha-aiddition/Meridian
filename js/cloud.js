@@ -50,7 +50,7 @@ function updateAuthButton() {
   const btn = document.getElementById('header-auth');
   if (!btn) return;
   if (currentUser) {
-    const label = currentUser.user_metadata?.student_name || currentUser.email.split('@')[0];
+    const label = currentUser.email.split('@')[0].split('.').map(p => p.charAt(0).toUpperCase() + p.slice(1)).join(' ');
     btn.textContent = label;
     btn.title = `Signed in as ${currentUser.email} — click for account options`;
   } else {
