@@ -32,15 +32,40 @@ const METHODS = {
       'No pilot — typos and ambiguous wording cost you the final dataset.',
     ],
     sample: 'Quantitative — use Cochran\'s formula for proportions, or G*Power for regression / ANOVA effect sizes. For exploratory survey work, n=150–300 is a common floor.',
-    template: `Questionnaire structure:
+    template: `DEDUCTIVE METHODS
+1. Find your theory
+   - Select established theory/framework
+   - Draw your study from prior literature
+   - Hypothesise (in 2 steps)
+2. Add or remove constructs
+   - Refine model: Include/exclude variables
+   - Adapt theory to research context
+   - Modify constructs for precision
+3. Identify the scale / questions / items
+   - Design measures/tests for hypotheses
+   - Proceed with structured instruments
+4. Begin data collection
+   - Obtain ethical approval from the School
+   - Create your survey (think of the order and type of the questions)
+   - Send out your survey (think of LinkedIn, emails, acquaintances, colleagues, friends, lecturers — TARGET INFORMANTS / survey takers / "answerers" :) )
+5. Analyse the data (in several steps, discussed in the next session)
+   - First the data identification and cleaning, visualisation (in 5 steps)
+   - Then the hypothesis testing
 
-— Section A: Demographics (5–7 items).
-— Section B: Independent variable scales (validated, cite source).
-— Section C: Moderators / mediators.
-— Section D: Dependent variable.
-— Section E: Open comment + thank you.
+QUANTITATIVE METHODS STEPS (DATA PREPARATION)
+For both quant methods (survey and experiment), follow the same data prep:
+  a. Identify the type of data
+  b. Summarise the data
+  c. Visualise
+  d. Check for missing values
+  e. Remove outliers
 
-Include attention checks for online distribution.`,
+SURVEY DATA ANALYSIS
+  Step 1: Confirmatory Factor Analysis (build cumulative factor for each construct)
+  Step 2: Correlation test
+  Step 3: Check for normality of residuals
+  Step 4: Regression
+  Step 5: Interpret your results!`,
   },
   case: {
     title: 'Case study', icon: 'building',
@@ -70,13 +95,82 @@ E. Analysis plan — pattern matching, explanation building, time-series, cross-
       'Cross-sectional design described as experimental.',
     ],
     sample: 'Run a power analysis (e.g. G*Power). For a medium effect (f=0.25), α=.05, power=.80 across two groups, expect ~64 per group. Adjust for attrition.',
-    template: `Experimental protocol:
+    template: `DEDUCTIVE METHODS
+1. Find your theory
+   - Select established theory/framework
+   - Draw your study from prior literature
+   - Hypothesise (in 2 steps)
+2. Add or remove constructs
+   - Refine model: Include/exclude variables
+   - Adapt theory to research context
+   - Modify constructs for precision
+3. Identify the scale / questions / items
+   - Design measures/tests for hypotheses
+   - Proceed with structured instruments
+4. Begin data collection
+   - Obtain ethical approval from the School
+   - Set up conditions, randomisation procedure, and manipulation check
+   - Recruit participants and run the experiment
+5. Analyse the data (in several steps, discussed in the next session)
+   - First the data identification and cleaning, visualisation (in 5 steps)
+   - Then the hypothesis testing
 
-1. Hypotheses (H1…) explicit and directional.
-2. Conditions, randomisation procedure, blinding.
-3. Manipulation + manipulation check.
-4. Outcome measures (primary, secondary), validated scales.
-5. Analysis: ANOVA / ANCOVA / regression. Pre-register if possible.`,
+QUANTITATIVE METHODS STEPS (DATA PREPARATION)
+For both quant methods (survey and experiment), follow the same data prep:
+  a. Identify the type of data
+  b. Summarise the data
+  c. Visualise
+  d. Check for missing values
+  e. Remove outliers
+
+EXPERIMENT SET UP
+  - Objective
+  - Hypotheses
+  - IV and DV
+  - Internal and external validity
+  - Control variables
+  - Manipulation conditions
+  - Measure the difference
+
+EXPERIMENT DATA ANALYSIS
+  Step 1: Confirmatory Factor Analysis (CFA)
+    - Run a CFA on each multi-item construct. This applies to the DV, and to any manipulation-check or control scales.
+    - Check the model fit (CFI, TLI, RMSEA, SRMR).
+    - Check the factor loadings.
+    - Check reliability (Cronbach's alpha or composite reliability).
+    - Build one composite score for each construct. Use the mean or the factor score.
+  Step 2: Manipulation check and group comparison
+    - Confirm that participants perceived the conditions as intended.
+    - Check that the groups are comparable on the control variables, such as age and experience. This shows that random assignment worked.
+  Step 3: Correlation test
+    - Test the relationships between the DV, the controls and any continuous variables.
+    - Use Pearson's correlation if the data are normal. Use Spearman's if they are not.
+    - Look for multicollinearity among the predictors.
+  Step 4: ANOVA
+    - Use ANOVA to test whether the DV mean differs across the manipulation conditions.
+    - Use a one-way ANOVA for one IV. Use a factorial ANOVA for two or more IVs, which also tests interaction effects.
+    - Use ANCOVA if you need to adjust for control variables.
+    - Check the assumptions:
+      * The DV is approximately normal within each group.
+      * The group variances are equal (Levene's test). If they are not, use Welch's ANOVA.
+      * Observations are independent.
+    - If the overall F-test is significant, run post-hoc tests (Tukey or Bonferroni) to see which conditions differ.
+    - Report the effect size (η² or partial η²).
+    - With only two conditions, an independent-samples t-test gives the same result.
+  Step 5: Check normality of residuals
+    - Use a Q–Q plot and the Shapiro–Wilk test.
+    - Do this for the ANOVA model and again for the regression model.
+    - If the residuals are not normal, use a non-parametric alternative (Kruskal–Wallis) or robust methods.
+  Step 6: Regression
+    - Regress the DV on the manipulation (dummy-coded), with the control variables added.
+    - Add interaction terms if you hypothesise moderation.
+    - Regression extends ANOVA by letting you adjust for the controls.
+    - Check the other assumptions: linearity, homoscedasticity and multicollinearity (VIF).
+  Step 7: Interpret your results
+    - State whether each hypothesis is supported, and report the effect sizes, confidence intervals and p-values.
+    - Describe the size of the difference between conditions in practical terms.
+    - Link the findings back to the objective.
+    - Discuss the limits to internal and external validity.`,
   },
   ethnography: {
     title: 'Ethnography', icon: 'eye',
