@@ -247,7 +247,7 @@ function renderPanel(methodId) {
         <div>
           <p class="text-xs uppercase tracking-wider text-ink-soft mb-1">Sample-size guidance</p>
           <p class="text-sm">${escapeHtml(m.sample)}</p>
-          <p class="text-xs mt-2"><a href="https://www.statskingdom.com/sample_size_regression.html" target="_blank" rel="noopener" class="text-accent underline">Stats Kingdom — sample size calculator</a></p>
+          ${(methodId === 'survey' || methodId === 'experiment') ? `<p class="text-xs mt-2"><a href="https://www.statskingdom.com/sample_size_regression.html" target="_blank" rel="noopener" class="text-accent underline">Stats Kingdom — sample size calculator</a></p>` : ''}
           <label class="mt-3">Your sample-size plan</label>
           <textarea id="sample-size" rows="3">${escapeHtml(s.sampleSize || '')}</textarea>
         </div>
